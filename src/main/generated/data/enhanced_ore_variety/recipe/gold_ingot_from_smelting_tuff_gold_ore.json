@@ -1,5 +1,6 @@
 {
   "type": "minecraft:smelting",
+  "cookingtime": 200,
   "experience": 1.0,
   "group": "gold_ore",
   "ingredient": "enhanced_ore_variety:tuff_gold_ore",

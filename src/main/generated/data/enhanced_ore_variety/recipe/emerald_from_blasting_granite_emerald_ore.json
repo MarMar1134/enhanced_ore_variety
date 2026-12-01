@@ -1,5 +1,6 @@
 {
   "type": "minecraft:blasting",
+  "cookingtime": 100,
   "experience": 1.0,
   "group": "emerald_ore",
   "ingredient": "enhanced_ore_variety:granite_emerald_ore",

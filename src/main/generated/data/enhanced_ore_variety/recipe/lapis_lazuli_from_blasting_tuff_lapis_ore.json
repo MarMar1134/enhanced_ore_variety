@@ -1,5 +1,6 @@
 {
   "type": "minecraft:blasting",
+  "cookingtime": 100,
   "experience": 0.2,
   "group": "lapis_ore",
   "ingredient": "enhanced_ore_variety:tuff_lapis_ore",

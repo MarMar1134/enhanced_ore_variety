@@ -1,5 +1,6 @@
 {
   "type": "minecraft:smelting",
+  "cookingtime": 200,
   "experience": 0.1,
   "group": "coal_ore",
   "ingredient": "enhanced_ore_variety:granite_coal_ore",

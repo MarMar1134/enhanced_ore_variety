@@ -8,7 +8,7 @@ import net.marmar.enhanced_ore_variety.datagen.loot.EOVLootTableProvider;
 import net.marmar.enhanced_ore_variety.datagen.model.EOVModelProvider;
 import net.marmar.enhanced_ore_variety.datagen.recipe.EOVRecipeProvider;
 import net.marmar.enhanced_ore_variety.datagen.tag.EOVBlockTagProvider;
-import net.marmar.enhanced_ore_variety.worldgen.EOVConfiguredFeatures;
+import net.marmar.enhanced_ore_variety.worldgen.EOVFeatures;
 import net.marmar.enhanced_ore_variety.worldgen.EOVPlacedFeatures;
 import net.marmar.enhanced_ore_variety.worldgen.EOVWorldGenerator;
 import net.minecraft.core.RegistrySetBuilder;
@@ -49,7 +49,7 @@ public class EOVDataGenerator implements DataGeneratorEntrypoint {
 
     @Override
     public void buildRegistry(RegistrySetBuilder registryBuilder) {
-        registryBuilder.add(Registries.CONFIGURED_FEATURE, EOVConfiguredFeatures::boostrap);
+        registryBuilder.add(Registries.FEATURE, EOVFeatures::boostrap);
         registryBuilder.add(Registries.PLACED_FEATURE, EOVPlacedFeatures::boostrap);
     }
 }

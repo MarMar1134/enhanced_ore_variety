@@ -3,7 +3,7 @@
   "criteria": {
     "has_the_recipe": {
       "conditions": {
-        "recipe": "enhanced_ore_variety:lapis_lazuli_from_blasting_tuff_lapis_ore"
+        "recipes": "enhanced_ore_variety:lapis_lazuli_from_blasting_tuff_lapis_ore"
       },
       "trigger": "minecraft:recipe_unlocked"
     },

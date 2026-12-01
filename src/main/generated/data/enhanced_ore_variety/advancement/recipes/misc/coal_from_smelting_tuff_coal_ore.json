@@ -3,7 +3,7 @@
   "criteria": {
     "has_the_recipe": {
       "conditions": {
-        "recipe": "enhanced_ore_variety:coal_from_smelting_tuff_coal_ore"
+        "recipes": "enhanced_ore_variety:coal_from_smelting_tuff_coal_ore"
       },
       "trigger": "minecraft:recipe_unlocked"
     },

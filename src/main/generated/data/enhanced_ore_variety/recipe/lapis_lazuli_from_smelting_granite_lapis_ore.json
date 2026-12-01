@@ -1,5 +1,6 @@
 {
   "type": "minecraft:smelting",
+  "cookingtime": 200,
   "experience": 0.2,
   "group": "lapis_ore",
   "ingredient": "enhanced_ore_variety:granite_lapis_ore",
