@@ -1,7 +1,5 @@
 {
   "type": "minecraft:blasting",
-  "category": "misc",
-  "cookingtime": 100,
   "experience": 0.2,
   "group": "lapis_ore",
   "ingredient": "enhanced_ore_variety:andesite_lapis_ore",
